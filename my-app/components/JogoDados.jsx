@@ -12,8 +12,8 @@ import Dado from "./Dado";
         function jogar() {
             if (rodada > 5) return;
 
-            const v1 = Math.floor(Math.random() * 6) + 1;
-            const v2 = Math.floor(Math.random() * 6) + 1;
+            const v1 = Math.floor(Math.random() * 7);
+            const v2 = Math.floor(Math.random() * 7);
 
             setD1(v1);
             setD2(v2);
